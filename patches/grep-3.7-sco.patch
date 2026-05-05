@@ -1,0 +1,22 @@
+--- a/lib/unistd.in.h
++++ b/lib/unistd.in.h
+@@ -1229,7 +1229,7 @@
+                                     _GL_ARG_NONNULL ((1)));
+ _GL_CXXALIAS_RPL (gethostname, int, (char *name, size_t len));
+ # else
+-#  if !@HAVE_GETHOSTNAME@
++#  if 0  /* SCO patch */
+ _GL_FUNCDECL_SYS (gethostname, int, (char *name, size_t len)
+                                     _GL_ARG_NONNULL ((1)));
+ #  endif
+--- a/lib/getprogname.c
++++ b/lib/getprogname.c
+@@ -288,7 +288,7 @@
+     }
+   return "?";
+ # else
+-#  error "getprogname module not ported to this OS"
++  return "?";
+ # endif
+ }
+ 
