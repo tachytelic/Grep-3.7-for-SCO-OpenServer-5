@@ -29,7 +29,7 @@ notices is GNU until they're somewhere it isn't.
 
 ```sh
 # On the SCO box:
-curl -LO https://github.com/tachytelic/Grep-3.7-for-SCO-OpenServer-5/releases/download/v1.0.0/grep-3.7-sco.tar.gz
+/usr/local/bin/curl -LO https://github.com/tachytelic/Grep-3.7-for-SCO-OpenServer-5/releases/download/v1.0.0/grep-3.7-sco.tar.gz
 gtar xzf grep-3.7-sco.tar.gz
 mv install /usr/local/grep-3.7
 export PATH=/usr/local/grep-3.7/bin:$PATH
